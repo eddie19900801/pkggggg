@@ -1,0 +1,54 @@
+{
+  "predictions": [
+    {
+      "x": 699.5,
+      "y": 418.5,
+      "width": 35,
+      "height": 73,
+      "confidence": 0.911,
+      "class": "JS",
+      "class_id": 43,
+      "detection_id": "93fc9f24-60e2-4454-98d1-3016f920dbd3"
+    },
+    {
+      "x": 602.5,
+      "y": 418.5,
+      "width": 37,
+      "height": 71,
+      "confidence": 0.657,
+      "class": "5H",
+      "class_id": 18,
+      "detection_id": "08c00dbc-0406-4a76-ba5f-f53131616a64"
+    },
+    {
+      "x": 411,
+      "y": 419.5,
+      "width": 36,
+      "height": 73,
+      "confidence": 0.567,
+      "class": "4D",
+      "class_id": 13,
+      "detection_id": "5d698788-24d8-4b8b-a383-20b0a833699f"
+    },
+    {
+      "x": 507,
+      "y": 419.5,
+      "width": 36,
+      "height": 73,
+      "confidence": 0.481,
+      "class": "3D",
+      "class_id": 9,
+      "detection_id": "39cab7f6-1106-40ef-9412-0c1ef6985019"
+    },
+    {
+      "x": 795.5,
+      "y": 419.5,
+      "width": 37,
+      "height": 75,
+      "confidence": 0.469,
+      "class": "3C",
+      "class_id": 8,
+      "detection_id": "24b28ccc-0d3d-4fe7-bb98-00716ad7a46e"
+    }
+  ]
+}

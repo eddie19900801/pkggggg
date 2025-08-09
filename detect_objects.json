@@ -1,0 +1,444 @@
+{
+  "predictions": [
+    {
+      "x": 709,
+      "y": 384,
+      "width": 140,
+      "height": 42,
+      "confidence": 0.952,
+      "class": "table_pot",
+      "class_id": 7,
+      "detection_id": "0d3e7c08-2dd6-4be3-a9ce-5bf066d58dd8"
+    },
+    {
+      "x": 1166.5,
+      "y": 264.5,
+      "width": 189,
+      "height": 201,
+      "confidence": 0.932,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "4c34d215-ba51-48ec-9a5a-5ab1cd8242e6"
+    },
+    {
+      "x": 118.5,
+      "y": 529,
+      "width": 187,
+      "height": 198,
+      "confidence": 0.931,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "17581f24-4901-4c7c-805c-d1832f710eb0"
+    },
+    {
+      "x": 706,
+      "y": 180.5,
+      "width": 190,
+      "height": 199,
+      "confidence": 0.93,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "7efedb42-c910-456b-9288-50e1423882b1"
+    },
+    {
+      "x": 247,
+      "y": 215.5,
+      "width": 150,
+      "height": 61,
+      "confidence": 0.93,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "ff2a990d-fed7-42dd-b90a-9b195adbea5c"
+    },
+    {
+      "x": 708.5,
+      "y": 132.5,
+      "width": 149,
+      "height": 61,
+      "confidence": 0.926,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "cfef3388-5a89-4e0c-9d55-b3d02c98ce43"
+    },
+    {
+      "x": 1295.5,
+      "y": 480,
+      "width": 151,
+      "height": 58,
+      "confidence": 0.926,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "a3fb0ad4-cf9b-49d8-a61f-76509f10906f"
+    },
+    {
+      "x": 1169,
+      "y": 214.5,
+      "width": 150,
+      "height": 57,
+      "confidence": 0.924,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "492557fb-335a-4557-8848-ef7764ce5fab"
+    },
+    {
+      "x": 247,
+      "y": 264,
+      "width": 190,
+      "height": 200,
+      "confidence": 0.924,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "868fe6e2-6edc-4a3e-b93f-6a1b1b2da226"
+    },
+    {
+      "x": 707.5,
+      "y": 854,
+      "width": 231,
+      "height": 248,
+      "confidence": 0.923,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "d2d703a0-1bf5-4f01-ab38-9becc0002499"
+    },
+    {
+      "x": 297.5,
+      "y": 731,
+      "width": 149,
+      "height": 60,
+      "confidence": 0.92,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "5b84b78e-4606-4e4b-ae3b-5966077ab048"
+    },
+    {
+      "x": 121,
+      "y": 480.5,
+      "width": 150,
+      "height": 61,
+      "confidence": 0.92,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "8eccbef8-a63b-4df4-850c-5a0021a90af2"
+    },
+    {
+      "x": 1169.5,
+      "y": 306,
+      "width": 171,
+      "height": 30,
+      "confidence": 0.913,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "dc0a66ad-289b-47ca-801e-26c951f3101c"
+    },
+    {
+      "x": 294,
+      "y": 781,
+      "width": 184,
+      "height": 196,
+      "confidence": 0.911,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "93fea90f-6f6b-474c-b3b9-8e4ee347187d"
+    },
+    {
+      "x": 1117,
+      "y": 780.5,
+      "width": 186,
+      "height": 197,
+      "confidence": 0.911,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "1dc44823-198d-4ac3-92e7-b1d16a7368ec"
+    },
+    {
+      "x": 1118,
+      "y": 731,
+      "width": 150,
+      "height": 62,
+      "confidence": 0.911,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "41e1b18c-77b8-4f7c-bbc0-541ace79d4ce"
+    },
+    {
+      "x": 1291.5,
+      "y": 529,
+      "width": 187,
+      "height": 198,
+      "confidence": 0.91,
+      "class": "player_sit",
+      "class_id": 5,
+      "detection_id": "7431abc3-b57e-4dee-8405-482c6427f585"
+    },
+    {
+      "x": 998,
+      "y": 709,
+      "width": 48,
+      "height": 44,
+      "confidence": 0.903,
+      "class": "d_btn",
+      "class_id": 1,
+      "detection_id": "673eccfb-714f-4ef1-82f3-2145d5f8c600"
+    },
+    {
+      "x": 248.5,
+      "y": 306,
+      "width": 169,
+      "height": 30,
+      "confidence": 0.896,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "5ba14c1b-0e59-46c6-a305-1f5e6d6caa8b"
+    },
+    {
+      "x": 422,
+      "y": 659.5,
+      "width": 56,
+      "height": 65,
+      "confidence": 0.889,
+      "class": "player_bet",
+      "class_id": 2,
+      "detection_id": "8f94c7c4-79c3-4463-bb21-ba48491e627a"
+    },
+    {
+      "x": 121.5,
+      "y": 571,
+      "width": 167,
+      "height": 30,
+      "confidence": 0.888,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "8d5048f5-d9ef-4ec5-9519-8d7c8a849b38"
+    },
+    {
+      "x": 708,
+      "y": 794,
+      "width": 188,
+      "height": 76,
+      "confidence": 0.882,
+      "class": "back_card",
+      "class_id": 0,
+      "detection_id": "34e5d1c9-1846-4bd4-a7d0-b4f4faa0343c"
+    },
+    {
+      "x": 707,
+      "y": 692,
+      "width": 72,
+      "height": 62,
+      "confidence": 0.876,
+      "class": "player_bet",
+      "class_id": 2,
+      "detection_id": "6794c3fd-feb2-412e-a226-1e6a90cb1140"
+    },
+    {
+      "x": 297,
+      "y": 821,
+      "width": 168,
+      "height": 30,
+      "confidence": 0.875,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "eaf4849e-60bd-4745-9db8-9e9e287dbe6a"
+    },
+    {
+      "x": 708.5,
+      "y": 223,
+      "width": 169,
+      "height": 30,
+      "confidence": 0.87,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "68e7de1f-d1c7-4880-872d-f8a552ddcde0"
+    },
+    {
+      "x": 709,
+      "y": 906.5,
+      "width": 212,
+      "height": 37,
+      "confidence": 0.849,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "a629c95c-76c2-4a92-8949-a7df4d963450"
+    },
+    {
+      "x": 1121,
+      "y": 821,
+      "width": 170,
+      "height": 30,
+      "confidence": 0.848,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "af0f6a7b-f09e-41b4-a371-da3fb0290af4"
+    },
+    {
+      "x": 1054,
+      "y": 785.5,
+      "width": 44,
+      "height": 37,
+      "confidence": 0.845,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "505077df-f98d-4abc-973a-defa03d76503"
+    },
+    {
+      "x": 1296,
+      "y": 571,
+      "width": 172,
+      "height": 30,
+      "confidence": 0.843,
+      "class": "player_name",
+      "class_id": 4,
+      "detection_id": "3b501564-e8ef-41cd-83f0-1f8ebaaeff3c"
+    },
+    {
+      "x": 121,
+      "y": 603.5,
+      "width": 164,
+      "height": 33,
+      "confidence": 0.842,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "8d2de259-b06a-492f-a7b6-8f39f5652294"
+    },
+    {
+      "x": 232,
+      "y": 785,
+      "width": 46,
+      "height": 40,
+      "confidence": 0.839,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "f359624c-c6f9-489e-8e8c-f1d4f0889594"
+    },
+    {
+      "x": 1102,
+      "y": 268,
+      "width": 48,
+      "height": 42,
+      "confidence": 0.832,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "0ea4135f-acba-489e-8b66-f83ce281bd55"
+    },
+    {
+      "x": 709,
+      "y": 947,
+      "width": 208,
+      "height": 40,
+      "confidence": 0.828,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "fdecd05c-06d8-470d-9e17-b3f3970b8c28"
+    },
+    {
+      "x": 1295,
+      "y": 603.5,
+      "width": 164,
+      "height": 33,
+      "confidence": 0.824,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "42369a92-58d0-4e73-b335-fab932610a9a"
+    },
+    {
+      "x": 708,
+      "y": 255.5,
+      "width": 162,
+      "height": 33,
+      "confidence": 0.82,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "321a1c18-5401-4420-ac6a-717cde9689f0"
+    },
+    {
+      "x": 249,
+      "y": 338.5,
+      "width": 164,
+      "height": 31,
+      "confidence": 0.82,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "f2eb622c-d01a-471a-a3a0-759a1966aab8"
+    },
+    {
+      "x": 183,
+      "y": 270,
+      "width": 46,
+      "height": 38,
+      "confidence": 0.819,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "110d370c-f20a-4913-aacc-c4223ed0fa5d"
+    },
+    {
+      "x": 1169,
+      "y": 338,
+      "width": 164,
+      "height": 32,
+      "confidence": 0.818,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "4ff8bda9-0ddb-4bce-bdbf-3eddb1fe77c3"
+    },
+    {
+      "x": 297.5,
+      "y": 854,
+      "width": 165,
+      "height": 32,
+      "confidence": 0.799,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "0436063c-418a-4892-b349-7dfc56fcb11d"
+    },
+    {
+      "x": 1229,
+      "y": 533.5,
+      "width": 48,
+      "height": 41,
+      "confidence": 0.792,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "9186d355-57de-4e6a-b01d-fb0990b15e24"
+    },
+    {
+      "x": 56.5,
+      "y": 534,
+      "width": 47,
+      "height": 38,
+      "confidence": 0.79,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "b2de6830-aacc-44dd-b0c2-a8b9e0fddca1"
+    },
+    {
+      "x": 626.5,
+      "y": 861.5,
+      "width": 55,
+      "height": 47,
+      "confidence": 0.786,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "33ef3a63-1e33-407c-a526-6296faad34c4"
+    },
+    {
+      "x": 1120,
+      "y": 853.5,
+      "width": 162,
+      "height": 31,
+      "confidence": 0.777,
+      "class": "player_bla",
+      "class_id": 3,
+      "detection_id": "938a0961-99bc-4838-8a87-009558416de0"
+    },
+    {
+      "x": 642.5,
+      "y": 185.5,
+      "width": 45,
+      "height": 37,
+      "confidence": 0.771,
+      "class": "player_vpip",
+      "class_id": 6,
+      "detection_id": "b5f0a379-0f17-47fe-b82d-a3b1a5894672"
+    }
+  ]
+}
